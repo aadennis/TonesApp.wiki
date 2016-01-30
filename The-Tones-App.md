@@ -8,4 +8,4 @@ Indeed the "push a button" part will be replaced by voice.
 
 ![Extract from the test run in Visual Studio](https://dennisaa.files.wordpress.com/2016/01/randomintervals.jpg)
 
-You can hear a sample of how it sounds on [SoundCloud](<iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/244622558&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>).
+You can hear a sample of how it sounds on [SoundCloud](https://soundcloud.com/aadennis/fiverandomintervals)
